@@ -28,17 +28,17 @@ import VanillaTilt from "vanilla-tilt";
 import { motion } from "framer-motion";
 
 const aboutStats = [
-  { label: "Years of experience", value: "3+" },
-  { label: "Technologies mastered", value: "5+" },
-  { label: "Companies worked with", value: "15+" },
+  { label: "Years of experience", value: "2+" },
+  { label: "Technologies mastered", value: "3+" },
+  { label: "Companies worked with", value: "1+" },
 ];
 
 const projects = [
   {
-    title: "Unqueue",
-    description: "E-commerce platform for selling digital products",
+    title: "KadaGo",
+    description: "KadaGo is a location-based food discovery platform for finding hidden local eateries and street food spots through community reviews, reels, and map-based exploration.",
     image: "/assets/unqueue.webm",
-    href: "https://unqueue.shop/",
+    href: "https://pettykada.vercel.app/",
   },
   {
     title: "InfiniteVPS",
@@ -62,7 +62,7 @@ const projects = [
     title: "This website",
     description: "My personal website",
     image: "/assets/portfolio.webm",
-    href: "https://github.com/wendoj/portfolio",
+    href: "https://github.com/amjadshaneeb/portfolio",
   },
 ];
 
@@ -190,9 +190,9 @@ export default function Home() {
               data-scroll-speed=".09"
               className="flex flex-row items-center space-x-1.5"
             >
-              <span className={styles.pill}>next.js</span>
-              <span className={styles.pill}>tailwindcss</span>
-              <span className={styles.pill}>typescript</span>
+              <span className={styles.pill}>Flutter</span>
+              <span className={styles.pill}>Dart</span>
+              <span className={styles.pill}>React</span>
             </div>
             <div>
               <h1
@@ -206,7 +206,7 @@ export default function Home() {
                   <br />
                 </span>
                 <span className="clash-grotesk text-gradient text-6xl 2xl:text-8xl">
-                  WendoJ.
+                  Amjad Shaneeb.
                 </span>
               </h1>
               <p
@@ -215,7 +215,7 @@ export default function Home() {
                 data-scroll-speed=".06"
                 className="mt-1 max-w-lg tracking-tight text-muted-foreground 2xl:text-xl"
               >
-                An experienced full-stack website developer with a passion for
+                An experienced Flutter developer with a passion for
                 crafting unique digital experiences.
               </p>
             </div>
@@ -225,7 +225,7 @@ export default function Home() {
               data-scroll-speed=".06"
               className="flex flex-row items-center space-x-1.5 pt-6"
             >
-              <Link href="mailto:wendoj@proton.me" passHref>
+              <Link href="mailto:amjadshaneeb783@gmail.com" passHref>
                 <Button>
                   Get in touch <ChevronRight className="ml-1 h-4 w-4" />
                 </Button>
@@ -269,15 +269,15 @@ export default function Home() {
             className="my-14 flex max-w-6xl flex-col justify-start space-y-10"
           >
             <h2 className="py-16  pb-2 text-3xl font-light leading-normal tracking-tighter text-foreground xl:text-[40px]">
-              I&apos;m an experienced full-stack developer proficient in{" "}
+              I&apos;m an experienced Flutter developer proficient in{" "}
               <Link
-                href="https://create.t3.gg/"
+                href="https://flutter.dev/"
                 target="_blank"
                 className="underline"
               >
-                TypeScript, Tailwind, and Next.js
+                Flutter, Dart, Firebase, Supabase, SQLite, and Provider
               </Link>{" "}
-              since 2021. My experience spans from startups to mid-sized
+              since 2023. My experience spans from startups to mid-sized
               companies, where I&apos;ve been instrumental in the entire product
               design process; from ideation and wireframing, through
               prototyping, to the delivery of the final product, all while
@@ -446,7 +446,7 @@ export default function Home() {
               I&apos;m currently available for freelance work and open to
               discussing new projects.
             </p>
-            <Link href="mailto:wendoj@proton.me" passHref>
+            <Link href="mailto:amjadshaneeb783@gmail.com" passHref>
               <Button className="mt-6">Get in touch</Button>
             </Link>
           </div>
@@ -479,7 +479,7 @@ function Gradient() {
               y2="474.645"
               gradientUnits="userSpaceOnUse"
             >
-              <stop stopColor="#7980fe" />
+              <stop stopColor="#79fe8d" />
               <stop offset={1} stopColor="#f0fff7" />
             </linearGradient>
           </defs>
@@ -506,7 +506,7 @@ function Gradient() {
               y2="474.645"
               gradientUnits="userSpaceOnUse"
             >
-              <stop stopColor="#9A70FF" />
+              <stop stopColor="#ffa470" />
               <stop offset={1} stopColor="#838aff" />
             </linearGradient>
           </defs>
